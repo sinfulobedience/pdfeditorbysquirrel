@@ -1,0 +1,3 @@
+# Dependencies for optional Python PyMuPDF vector backend (server.py + pdf_engine.py)
+pymupdf>=1.24.0
+Pillow>=10.0.0
